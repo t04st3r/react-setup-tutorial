@@ -85,9 +85,6 @@ my-react-app/
 ├── public/
 ├── src/
 │   ├── assets/
-│   ├── components/
-│   │   ├── HelloWorld.tsx
-│   │   └── HelloWorld.scss
 │   ├── App.tsx
 │   ├── App.scss
 │   ├── main.tsx
